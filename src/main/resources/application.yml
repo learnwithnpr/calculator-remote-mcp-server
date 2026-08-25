@@ -1,0 +1,19 @@
+server:
+  port: 3001
+
+spring:
+  ai:
+    mcp:
+      server:
+        name: calculator-remote-mcp-server
+        version: 1.0.0
+        type: SYNC
+        protocol: STREAMABLE
+        instructions: "Localhost calculator MCP server for remote testing"
+        streamable-http:
+          mcp-endpoint: /mcp
+
+logging:
+  level:
+    root: INFO
+    org.springframework.ai.mcp: DEBUG
